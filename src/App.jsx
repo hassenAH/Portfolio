@@ -1,4 +1,5 @@
 import { BrowserRouter } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import {
   About,
   Contact,
@@ -41,6 +42,7 @@ const App = () => {
           <Contact />
         </div>
       </div>
+      <Analytics />
     </BrowserRouter>
   );
 };
